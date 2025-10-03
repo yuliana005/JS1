@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 5</title>
+</head>
+<body>
+    <script>
+        // 5.4 задание
+        // let avar1 = parseInt(prompt("Введите число в километрах: "));
+        // alert(`В милях это ${avar1*=0.621371}`);
+        
+
+        // 5.7 задание
+        // let avar3 = parseInt(prompt("Введите пятизначное число: "));
+        // if(avar3 < 10000 || avar3 > 99999)
+        // {
+        //      alert("Это не пятизначное число, попробуйте еще раз")
+        // }
+        // else
+        // {
+        //     let avar3String = avar3.toString();
+        //     alert(`Результат: ${avar3} -> ${avar3String[4] + avar3String.slice(0,4)}`);
+        // }
+
+
+        //5.8 задание
+        // let avar4 = parseInt(prompt("Введите сумму денег в кошельке: "));
+        // let countvar = parseInt(prompt("Введите стоимость одной шоколадки: "));
+        // alert(`При указанной сумме ${avar4} и стоимости шоколадки ${countvar} вы можете купить ${Math.trunc(avar4 / countvar)} шоколадок и у вас останется ${avar4 % countvar} рублей`);
+
+        // 5.13 задание
+        let number = parseInt(prompt("Введите число:"));
+        let result = `Делители числа ${number}: `;
+
+            if (isNaN(number)) {
+                alert("Ошибка: введите корректное число!");
+            } else 
+            {
+            for (let i = 1; i <= Math.abs(number); i++) {
+                if (number % i === 0) {
+            result += i + " ";
+            }
+            }
+            alert(result);
+            }
+        // Задача 5.14
+        // let avar5 = parseInt(prompt("Введите первое число: "));
+        // let avar6 = parseInt(prompt("Введите второе число: "));
+        // var sign = prompt("Введите знак для операции: ");
+
+        // if(sign == '+') {
+        //     alert(`Результат операции ${avar5} ${sign} ${avar6} = ${avar5 + avar6}`);
+        // }
+        // else if(sign == '-')
+        // {
+        //     alert(`Результат операции ${avar5} ${sign} ${avar6} = ${avar5 - avar6}`);
+        // }
+        // else if(sign == '*')
+        // {
+        //     alert(`Результат операции ${avar5} ${sign} ${avar6} = ${avar5 * avar6}`);
+        // }
+        // else if(sign == '/') {
+        //     if(avar6 ==0) alert("Второе число в данном отношении не может быть 0");
+
+        //     else {
+        //         alert(`Результат операции ${avar5} ${sign} ${avar6} = ${(avar5 / avar6).toFixed(2)}`);
+        //     }
+        // }
+        // else if (sign == '%') {
+        //     alert(`Результат операции ${avar5} ${sign} ${avar6} = ${avar5 % avar6}`);
+        // }
+        // else {
+        //     alert("Проверьте корректность чисел и знака и повторите попытку");
+        // }
+        
+        
+    </script>
+</body>
+</html>

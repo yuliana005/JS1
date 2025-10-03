@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task2</title>
+</head>
+<body>
+    <script>
+        alert("Вам необходимо угадать число, заданное рандомно.");
+        let random_number = Math.floor(Math.random() * 100) +1;
+
+        function myFunction() {
+            let number_player = parseInt(prompt("Введите число: "));
+
+            if(number_player > random_number) {
+                alert("Cлишком много!");
+                return false;
+            }
+            else if(number_player < random_number)
+            {
+                alert("Cлишком мало!");
+            }
+            else {
+                alert("Вы угадали, поздравляю!");
+                return true;
+            }
+
+        }
+
+        while(!myFunction());
+
+        
+        
+    </script>
+</body>
+</html>

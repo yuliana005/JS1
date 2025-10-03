@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task3</title>
+</head>
+<body>
+    <div class="quiz_container">
+        <div class="question_container"> 
+            <div class="question1"> 
+                <h3>Вопрос 1: Какое из этих произведений написал Александр Пушкин??</h3>
+                <input type="radio" name="q1" value="1"> Герой нашего времени<br>
+                <input type="radio" name="q1" value="2"> Евгений Онегин<br>
+                <input type="radio" name="q1" value="3"> Мёртвые души<br>
+            </div>
+            
+            <div class="question2">
+                <h3>Вопрос 2: Какая планета Солнечной системы является самой крупной?</h3>
+                <input type="radio" name="q2" value="1"> Сатурн<br>
+                <input type="radio" name="q2" value="2"> Юпитер<br>
+                <input type="radio" name="q2" value="3"> Земля<br>
+            </div>
+            <div class="question3">
+                <h3>Вопрос 3: Какой химический элемент обозначается символом «Au»?</h3>
+                <input type="radio" name="q3" value="1"> Серебро<br>
+                <input type="radio" name="q3" value="2"> Железо<br>
+                <input type="radio" name="q3" value="3"> Золото<br>
+            </div>
+            <div class="question4">
+                <h3>Вопрос 4: Кто является автором знаменитой картины «Чёрный квадрат»?</h3>
+                <input type="radio" name="q4" value="1"> Василий Кандинский<br>
+                <input type="radio" name="q4" value="2"> Казимир Малевич<br>
+                <input type="radio" name="q4" value="3"> Пабло Пикассо<br>
+            </div>
+            <div class="question5">
+                <h3>Вопрос 5: Какой струнный музыкальный инструмент самый высокий по звучанию в симфоническом оркестре?</h3>
+                <input type="radio" name="q5" value="1"> Альт<br>
+                <input type="radio" name="q5" value="2"> Виолончель<br>
+                <input type="radio" name="q5" value="3"> Скрипка<br>
+            </div>
+        </div>
+        <button onclick="checkAnswers()">Завершить викторину</button>  
+    </div>
+        
+    <script>
+        
+        const correctAnswers = {
+            q1: "2", 
+            q2: "2", 
+            q3: "3", 
+            q4: "2", 
+            q5: "3"  
+        };
+
+        function checkAnswers() {
+            let score = 0;
+            const totalQuestions = 5; 
+
+            
+            for(let i = 1; i <= totalQuestions; i++) {
+                const questionName = "q" + i; // Исправлено 1 на i
+                const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+                
+                if (selectedOption && selectedOption.value === correctAnswers[questionName]) {
+                    score++;
+                }
+            }
+            
+            document.write(`
+                <h1>Результат викторины</h1>
+                <p>Вы ответили правильно на ${score} из ${totalQuestions} вопросов!</p>
+                <p>
+                    ${score === totalQuestions ? "Отличный результат!" : 
+                    score >= 3 ? "Хороший результат!" : 
+                    "Попробуйте еще раз!"}
+                </p>
+                <button onclick="location.reload()">Пройти викторину еще раз</button>
+            `);
+        }
+    </script>
+</body>
+</html>
